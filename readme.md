@@ -1,3 +1,5 @@
+
+
 # Game Development Resources
 
 A curated list of game development resources
@@ -132,7 +134,7 @@ A curated list of game development resources
 - [Cocos2d](http://cocos2d.org/)
 - [Gameobjects](https://code.google.com/p/gameobjects/)
 - [DevDocs](http://devdocs.io/)
-- [Program Arcade Games with Pyton an PyGame](http://programarcadegames.com/)
+- [Program Arcade Games with Python and PyGame](http://programarcadegames.com/)
 - [Vertex](http://artbypapercut.com/)
 - [Essential Math for Games Programmers](http://www.essentialmath.com/)
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/)
